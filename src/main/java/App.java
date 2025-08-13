@@ -12,6 +12,7 @@ public class App {
         Pessoa pessoa2 = gson.fromJson(json, Pessoa.class);
         System.out.println(pessoa.equals(pessoa2));
 
+
     }
 
 }
